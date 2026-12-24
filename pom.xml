@@ -2,13 +2,13 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>fr.lacontrevoie.altcha</groupId>
   <artifactId>keycloak-altcha</artifactId>
-  <version>2.0.0</version>
+  <version>2.1.0</version>
   <name>Registration Authenitcation Execution Provider for ALTCHA</name>
   <description>ALTCHA protects your users' privacy, rewards websites and helps businesses annotate their data. It's a 'drop in' replacement for reCAPTCHA/hCaptcha that you set up in minutes.</description>
   <packaging>jar</packaging>
 
   <properties>
-    <version.keycloak>26.6.3</version.keycloak>
+    <version.keycloak>26.8.4</version.keycloak>
     <maven.compiler.source>21</maven.compiler.source>
     <maven.compiler.target>21</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -50,12 +50,12 @@
       <dependency>
           <groupId>org.altcha</groupId>
           <artifactId>altcha</artifactId>
-          <version>2.0.1</version>
+          <version>2.1.1</version>
       </dependency>
       <dependency>
           <groupId>org.json</groupId>
           <artifactId>json</artifactId>
-          <version>20260522</version>
+          <version>20261213</version>
       </dependency>
   </dependencies>
   <build>

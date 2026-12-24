@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Used to build the JAR file from our custom runner_image
-# Using Debian Bookworm
+# Using Debian Stable
 
 # Install deps
 apt update && apt install -y maven openjdk-21-jdk-headless
