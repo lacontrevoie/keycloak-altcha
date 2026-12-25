@@ -48,7 +48,7 @@ You can customize the widget settings following [the documentation](https://altc
 
 Then, save the following into the `login/resources/js` folder:
 ```
-curl -o altcha.min.js https://cdn.jsdelivr.net/npm/altcha@3.0.11/dist/main/altcha.min.js
+curl -o altcha.min.js https://cdn.jsdelivr.net/npm/altcha@3.9.2/dist/main/altcha.min.js
 curl -o altcha-i18n.min.js https://cdn.jsdelivr.net/gh/altcha-org/altcha/dist/i18n/all.min.js
 ```
 _You will have to **update those files manually**, monitor [this Releases channel](https://github.com/altcha-org/altcha/releases) for security updates. Beware of breaking changes._
